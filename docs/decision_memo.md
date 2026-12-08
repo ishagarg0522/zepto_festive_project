@@ -12,7 +12,7 @@ Decision: which weekly supplier commitments for weeks 89–92 need topping up. A
 
 ## Insight
 
-Against the 0.80 cover threshold, Ghee (0.26), Kaju Katli (0.29), Incense Sticks (0.47), Cola (0.66) and Diya Set (0.74) fall short; Dates (0.94), Cashew (0.84) and Potato Chips (0.82) are covered. In the hold-back (weeks 85–88 actuals vs weeks 73–84 baseline) every category gap was within 3.4%; Sweets & Mithai ran 2.12% above baseline, cause unknown. No Focus SKU is flagged Review: the largest mean–median gap, Ghee's 52.67 units, is 0.43 × sd.
+Against the 0.80 cover threshold, Ghee (0.26), Kaju Katli (0.29), Incense Sticks (0.47), Cola (0.66) and Diya Set (0.74) fall short; Dates (0.94), Cashew (0.84) and Potato Chips (0.82) are covered. In the hold-back (weeks 85–88 actuals vs weeks 73–84 baseline) category gaps ranged from −3.37% (Dry Fruits & Gifting) to +2.12% (Sweets & Mithai, actual above baseline, cause unknown). No Focus SKU is flagged Review: the largest mean–median gap, Ghee's 52.67 units, is 0.43 × sd.
 
 ## Recommendation
 
